@@ -53,7 +53,8 @@
     <meta name="citation_publication_date" content="2026/08/28" />
     <meta name="citation_online_date" content="2026/08/28" />
     <meta name="citation_doi" content="10.20944/preprints202608.2108.v1" />
-    <meta name="citation_technical_report_institution" content="Simple Agent Lab" />
+    <meta name="citation_journal_title" content="Preprints.org" />
+    <meta name="citation_pdf_url" content="https://simpleagentlab.com/ai4ai/ai4ai-survey.pdf" />
     <meta name="citation_abstract_html_url" content="https://simpleagentlab.com/ai4ai/" />
     <meta name="citation_language" content="en" />
     <meta name="citation_keywords" content="AI4AI; AI for AI; large language models; LLM agents; AI agents; long-horizon agents; reliable region; reliable-horizon surface; benchmark survey; self-improving agents; self-evolving agents; recursive self-improvement; autonomous AI research; automated AI research; AI scientists; machine learning engineering; functional coupling; stage ownership; composition gap; agent harness; agent scaffolds; agent evaluation" />
@@ -349,6 +350,11 @@
           <sup>*</sup>Equal contribution · <sup>†</sup>Corresponding author
         </p>
         <div class="page-actions">
+          <a href="https://simpleagentlab.com/ai4ai/ai4ai-survey.pdf">
+            <span class="lang-en" lang="en">PDF</span>
+            <span class="lang-zh" lang="zh-CN">论文 PDF</span>
+          </a>
+          <a href="https://simpleagentlab.com/ai4ai/citation.bib">BibTeX</a>
           <a href="https://www.preprints.org/manuscript/202608.2108" target="_blank" rel="noreferrer">
             <span class="lang-en" lang="en">Paper on Preprints.org</span>
             <span class="lang-zh" lang="zh-CN">论文（Preprints.org）</span>
@@ -368,7 +374,7 @@
 
         <div class="abstract" id="abstract">
           <p>
-            <span class="lang-en" lang="en"><strong>Abstract:</strong> Frontier releases including <a href="https://www.anthropic.com/claude/fable" target="_blank" rel="noreferrer">Claude Fable 5</a>, <a href="https://openai.com/index/gpt-5-6/" target="_blank" rel="noreferrer">GPT-5.6</a>, <a href="https://www.kimi.com/ja-jp/blog/kimi-k3" target="_blank" rel="noreferrer">Kimi K3</a>, and <a href="https://z.ai/blog/glm-5.3" target="_blank" rel="noreferrer">GLM-5.3</a> are converging on sustained agentic work. AI agents can now run experiments, modify code and training pipelines, and iteratively improve AI artifacts, yet the relevant information is scattered across distinct concepts such as long-horizon agents, AI4AI, self-improvement, and recursive self-improvement. This survey asks how far an AI system can reliably carry an improvement process from idea to a validated result. Across model design, agent harnesses, benchmarks, automated research, and self-modifying systems, a consistent pattern emerges: AI is becoming increasingly capable at planning, coding, experimentation, optimization, and repair. Yet humans still largely determine the goals, evaluation criteria, and what counts as progress. Strong component performance also rarely translates into reliable end-to-end improvement; we call this the <strong>composition gap</strong>. Current systems can produce impressive improvements under bounded conditions, but evidence for reliable research judgment, causal experimentation, persistent gains, and compounding improvement remains limited.</span>
+            <span class="lang-en" lang="en"><strong>Abstract:</strong> Can AI improve AI? AI agents can now run experiments, modify code and training pipelines, and iteratively improve AI artifacts—bringing a long-standing idea closer to an empirical research question. Yet the rapidly expanding literature remains fragmented across long-horizon agents, AI for AI (AI4AI), self-improvement, and recursive self-improvement, making it difficult to tell how much progress has actually been made. This survey synthesizes evidence from hundreds of studies to answer this question. We organize the emerging AI4AI landscape around a simple question: how far can an AI system reliably carry an improvement process from idea to verified result? Across model design, agent harnesses, benchmarks, automated research, and self-modifying systems, we examine what current systems can do, how progress should be evaluated, and where claims of self-improvement remain unsupported. A striking pattern emerges in the information flow within the taxonomy–benchmark–model–harness structure of this survey. AI systems increasingly excel at the work of improvement—planning, coding, experimentation, optimization, and repair—but humans still largely determine the goals, evaluation criteria, and what ultimately counts as progress. Moreover, strong performance on individual components rarely translates into reliable end-to-end AI improvement. We call this composition gap. Today&#x27;s systems can already produce impressive improvements under bounded conditions, but evidence for reliable research judgment, causal experimentation, persistent gains, and compounding improvement remains limited. By separating demonstrated capability from extrapolated autonomy, this survey maps what AI4AI can do today—and what must change before AI can reliably improve AI itself. The eve ends the moment a system, for the first time, reliably strengthens its successors without humans specifying the goals or evaluation criteria. We hope this taxonomy and survey will help that moment arrive a little sooner.</span>
             <span class="lang-zh" lang="zh-CN"><strong>摘要：</strong>以 <a href="https://www.anthropic.com/claude/fable" target="_blank" rel="noreferrer">Claude Fable 5</a>、<a href="https://openai.com/index/gpt-5-6/" target="_blank" rel="noreferrer">GPT-5.6</a>、<a href="https://www.kimi.com/ja-jp/blog/kimi-k3" target="_blank" rel="noreferrer">Kimi K3</a>、<a href="https://z.ai/blog/glm-5.3" target="_blank" rel="noreferrer">GLM-5.3</a> 为代表的前沿模型，正在展现出支撑长程连续作业的潜力。AI Agent 已经能够调度实验、修改代码并优化训练管线，但相关研究目前分散在长程智能体、AI4AI、自我改进与递归自改进（RSI）等割裂概念中。本综述围绕一个核心问题展开：AI 系统能否独立且可靠地将一个改进设想推进至真实验证？通过系统梳理模型设计、Agent harness、基准评测、自动化科研与自修改系统，我们归纳出一个清晰格局：AI 在具体研发任务中已展现出极高的执行力，涵盖实验规划、代码实现、流程调度、超参优化与故障修复；但核心目标设定、评测准则裁决以及“有效进步”的界定权，依然严格受控于人类设计者。更关键的是，单项基准的高分极难转化为端到端的可靠自改进能力，我们称之为 <strong>composition gap</strong>。现有系统仅能在严格受限的边界内取得局部增益，而关于可靠科研判断、严谨因果实验、增益长期存续以及复合式自我改进的实证依据依然非常有限。</span>
           </p>
         </div>
@@ -641,18 +647,14 @@
           <span class="lang-zh" lang="zh-CN">本篇综述已在 Preprints.org 正式发布（<a href="https://doi.org/10.20944/preprints202608.2108.v1" target="_blank" rel="noreferrer">doi:10.20944/preprints202608.2108.v1</a>）。如果本项工作对你的研究有所启发，欢迎引用：</span>
         </p>
         <div class="cite-block">
-          <pre><code>@misc{wu2026eveai4ai,
-  title   = {{AI4AI} Survey: From Long-Horizon Agents to Recursive Self-Improvement---Definitions, Reliable Horizons, and Open Problems},
-  author  = {Wu, Kai and Lyu, Hao and Luo, Zhen and Wang, Chaofan and
-             Ye, Siyu and Lin, Jinghao and Ji, Xiaozhong and Jiang, Boyuan and
-             Wang, Shengzhi and Wang, Zihan and Ye, Yiwen and Wang, Hao and
-             Wang, Zimu and Liu, Wenzhe and Wang, Ruobing and Cai, Kai and
-             Xiong, Mingliang and Fang, Wen and Liu, Mingqing and
-             Zhang, Yifan and Yang, Lei and Hu, Xiaobin and Liu, Qingwen},
-  howpublished = {Preprints.org},
-  year    = {2026},
-  doi     = {10.5281/zenodo.22198847},
-  url     = {https://doi.org/10.5281/zenodo.22198847}
+          <pre><code>@article{wu2026ai4aisurvey,
+  title         = {{AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems}},
+  author        = {Wu, Kai and Lyu, Hao and Luo, Zhen and Wang, Chaofan and Ye, Siyu and Lin, Jinghao and Ji, Xiaozhong and Jiang, Boyuan and Wang, Shengzhi and Wang, Zihan and Ye, Yiwen and Wang, Hao and Wang, Zimu and Liu, Wenzhe and Wang, Ruobing and Cai, Kai and Xiong, Mingliang and Fang, Wen and Liu, Mingqing and Zhang, Yifan and Yang, Lei and Hu, Xiaobin and Liu, Qingwen},
+  year          = {2026},
+  journal       = {Preprints.org},
+  doi           = {10.20944/preprints202608.2108.v1},
+  url           = {https://www.preprints.org/manuscript/202608.2108},
+  note          = {Preprint}
 }</code></pre>
         </div>
 
