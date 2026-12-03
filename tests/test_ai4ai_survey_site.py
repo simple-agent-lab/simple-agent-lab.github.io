@@ -91,6 +91,11 @@ class SurveySiteBuildTests(unittest.TestCase):
         for anchor in ("#loop", "#closure", "#horizon", "#composition"):
             self.assertIn('href="%s%s"' % (LAB_PAGE_URL, anchor), self.page)
 
+    def test_paper_downloads_remain_on_canonical_lab_host(self):
+        for name in ("ai4ai-survey.pdf", "citation.bib"):
+            self.assertIn('href="%s%s"' % (LAB_PAGE_URL, name), self.page)
+            self.assertNotIn('href="%s%s"' % (SITE_URL, name), self.page)
+
     def test_pages_serves_the_raw_tree(self):
         self.assertTrue((self.out / ".nojekyll").exists())
 
