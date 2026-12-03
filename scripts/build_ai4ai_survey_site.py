@@ -355,6 +355,9 @@ def build_page(source):
         if old not in source:
             fail("rewrite target not found in ai4ai/index.html: %r" % old)
         source = source.replace(old, new)
+    # Downloads are hosted with the full paper, not copied to the short site.
+    for name in ("ai4ai-survey.pdf", "citation.bib"):
+        source = source.replace(SITE_URL + name, PAGE_URL + name)
     # Fragments that must keep pointing at the full article get it back.
     lastmod = grab(r'property="article:modified_time" content="([^"]+)"', source, "modified time")
     head = build_head(source, lastmod)
